@@ -1,0 +1,333 @@
+2025-11-11 17:31:27,407 - scrapers.coinmarketcap_parser - INFO - Fazendo request para: https://coinmarketcap.com/pt-br/
+2025-11-11 17:31:28,295 - scrapers.coinmarketcap_parser - INFO - Response status: 200
+2025-11-11 17:31:28,351 - scrapers.coinmarketcap_parser - INFO - Extraídas 10 criptomoedas
+2025-11-11 17:31:33,311 - utils.data_validator - INFO - Validados 10 de 10 registros
+2025-11-11 17:31:34,002 - utils.excel_exporter - INFO - Dados exportados para: c:\Users\migue\trabalho\análise de dados\selenium\crypto\data\cryptocurrencies_20251111_173133.xlsx
+2025-11-11 17:31:34,002 - utils.excel_exporter - INFO - Total de registros: 10
+2025-11-11 17:35:29,614 - scrapers.coinmarketcap_scraper - INFO - Fazendo request para: https://coinmarketcap.com/pt-br/
+2025-11-11 17:35:30,459 - scrapers.coinmarketcap_scraper - INFO - Response status: 200
+2025-11-11 17:35:30,462 - scrapers.coinmarketcap_scraper - INFO - Response size: 608582 chars
+2025-11-11 17:35:30,521 - scrapers.coinmarketcap_scraper - INFO - Tabela encontrada com seletor: table.cmc-table
+2025-11-11 17:35:30,523 - scrapers.coinmarketcap_scraper - INFO - Encontradas 100 linhas na tabela
+2025-11-11 17:35:30,529 - scrapers.coinmarketcap_scraper - INFO - Extraídas 10 criptomoedas válidas
+2025-11-11 17:35:33,964 - utils.data_validator - INFO - Validados 10 de 10 registros
+2025-11-11 17:35:34,195 - utils.excel_exporter - INFO - Dados exportados para: c:\Users\migue\trabalho\análise de dados\selenium\crypto\data\cryptocurrencies_20251111_173533.xlsx
+2025-11-11 17:35:34,195 - utils.excel_exporter - INFO - Total de registros: 10
+2025-11-11 18:10:46,862 - scrapers.coinmarketcap_scraper - INFO - Fazendo request para: https://coinmarketcap.com/pt-br/
+2025-11-11 18:10:47,541 - scrapers.coinmarketcap_scraper - INFO - Response status: 200
+2025-11-11 18:10:47,606 - scrapers.coinmarketcap_scraper - INFO - Encontradas 100 linhas na tabela
+2025-11-11 18:10:47,610 - scrapers.coinmarketcap_scraper - INFO - Extraídas 10 criptomoedas válidas
+2025-11-11 18:10:51,090 - utils.data_validator - INFO - Validados 10 de 10 registros
+2025-11-11 18:10:51,402 - utils.excel_exporter - INFO - Dados exportados para: c:\Users\migue\trabalho\análise de dados\selenium\crypto\data\cryptocurrencies_20251111_181051.xlsx
+2025-11-11 18:10:51,402 - utils.excel_exporter - INFO - Total de registros: 10
+2025-11-11 18:14:22,647 - scrapers.coinmarketcap_scraper - INFO - Fazendo request para: https://coinmarketcap.com/pt-br/
+2025-11-11 18:14:23,579 - scrapers.coinmarketcap_scraper - INFO - Response status: 200
+2025-11-11 18:14:23,643 - scrapers.coinmarketcap_scraper - INFO - Encontradas 100 linhas na tabela
+2025-11-11 18:14:23,647 - scrapers.coinmarketcap_scraper - INFO - Extraídas 10 criptomoedas válidas
+2025-11-11 18:14:23,648 - scrapers.coinmarketcap_scraper - INFO - Página 1: 10 cryptos extraídas
+2025-11-11 18:14:27,629 - scrapers.coinmarketcap_scraper - INFO - Fazendo request para página 2: https://coinmarketcap.com/pt-br/?page=2
+2025-11-11 18:14:27,802 - scrapers.coinmarketcap_scraper - INFO - Encontradas 100 linhas na tabela
+2025-11-11 18:14:27,806 - scrapers.coinmarketcap_scraper - INFO - Extraídas 10 criptomoedas válidas
+2025-11-11 18:14:27,806 - scrapers.coinmarketcap_scraper - INFO - Página 2: 10 cryptos extraídas
+2025-11-11 18:14:33,013 - scrapers.coinmarketcap_scraper - INFO - Fazendo request para página 3: https://coinmarketcap.com/pt-br/?page=3
+2025-11-11 18:14:33,225 - scrapers.coinmarketcap_scraper - INFO - Encontradas 100 linhas na tabela
+2025-11-11 18:14:33,229 - scrapers.coinmarketcap_scraper - INFO - Extraídas 10 criptomoedas válidas
+2025-11-11 18:14:33,229 - scrapers.coinmarketcap_scraper - INFO - Página 3: 10 cryptos extraídas
+2025-11-11 18:14:36,753 - scrapers.coinmarketcap_scraper - INFO - Fazendo request para página 4: https://coinmarketcap.com/pt-br/?page=4
+2025-11-11 18:14:36,847 - scrapers.coinmarketcap_scraper - INFO - Encontradas 100 linhas na tabela
+2025-11-11 18:14:36,852 - scrapers.coinmarketcap_scraper - INFO - Extraídas 10 criptomoedas válidas
+2025-11-11 18:14:36,852 - scrapers.coinmarketcap_scraper - INFO - Página 4: 10 cryptos extraídas
+2025-11-11 18:14:40,737 - scrapers.coinmarketcap_scraper - INFO - Fazendo request para página 5: https://coinmarketcap.com/pt-br/?page=5
+2025-11-11 18:14:40,995 - scrapers.coinmarketcap_scraper - INFO - Encontradas 100 linhas na tabela
+2025-11-11 18:14:40,999 - scrapers.coinmarketcap_scraper - INFO - Extraídas 10 criptomoedas válidas
+2025-11-11 18:14:40,999 - scrapers.coinmarketcap_scraper - INFO - Página 5: 10 cryptos extraídas
+2025-11-11 18:14:44,916 - scrapers.coinmarketcap_scraper - INFO - Fazendo request para página 6: https://coinmarketcap.com/pt-br/?page=6
+2025-11-11 18:14:45,305 - scrapers.coinmarketcap_scraper - INFO - Encontradas 100 linhas na tabela
+2025-11-11 18:14:45,308 - scrapers.coinmarketcap_scraper - INFO - Extraídas 10 criptomoedas válidas
+2025-11-11 18:14:45,308 - scrapers.coinmarketcap_scraper - INFO - Página 6: 10 cryptos extraídas
+2025-11-11 18:14:48,610 - scrapers.coinmarketcap_scraper - INFO - Total único: 60 cryptos (removidas 0 duplicatas)
+2025-11-11 18:14:48,613 - utils.data_validator - INFO - Validados 60 de 60 registros
+2025-11-11 18:14:50,936 - utils.excel_exporter - ERROR - Erro ao exportar para Excel: 'ExcelExporter' object has no attribute '_format_workbook'
+2025-11-11 18:52:13,713 - WDM - INFO - ====== WebDriver manager ======
+2025-11-11 18:52:15,443 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-11 18:52:16,178 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-11 18:52:17,058 - WDM - INFO - Driver [C:\Users\migue\.wdm\drivers\chromedriver\win64\142.0.7444.162\chromedriver-win32/chromedriver.exe] found in cache
+2025-11-11 18:52:18,402 - scrapers.selenium_scraper - INFO - Acessando: https://coinmarketcap.com/pt-br/
+2025-11-11 18:52:22,343 - scrapers.selenium_scraper - INFO - Página carregada, iniciando scroll para carregar mais cryptos...
+2025-11-11 18:52:22,344 - scrapers.selenium_scraper - INFO - 📦 Carregando lote 1/6 (alvo: 100 cryptos)
+2025-11-11 18:52:54,428 - scrapers.selenium_scraper - INFO - ✅ Lote 1 concluído: 91 cryptos carregadas no total
+2025-11-11 18:52:57,985 - scrapers.selenium_scraper - INFO - 📦 Carregando lote 2/6 (alvo: 200 cryptos)
+2025-11-11 18:53:22,836 - scrapers.selenium_scraper - INFO - ✅ Lote 2 concluído: 91 cryptos carregadas no total
+2025-11-11 18:53:23,393 - scrapers.selenium_scraper - INFO - 🎯 Carregamento concluído: 91 cryptos disponíveis
+2025-11-11 18:53:23,641 - scrapers.selenium_scraper - INFO - Encontradas 100 linhas na tabela
+2025-11-11 18:53:23,676 - scrapers.selenium_scraper - INFO - Extraídas 91 criptomoedas válidas de 100 linhas
+2025-11-11 18:53:23,677 - scrapers.selenium_scraper - INFO - Total de cryptos extraídas: 91
+2025-11-11 18:53:26,100 - utils.data_validator - INFO - Validados 91 de 91 registros
+2025-11-11 18:53:26,155 - utils.excel_exporter - INFO - Formatação aplicada para 91 registros
+2025-11-11 18:53:26,584 - utils.excel_exporter - INFO - Dados exportados para: c:\Users\migue\trabalho\análise de dados\selenium\crypto\data\cryptocurrencies_20251111_185326.xlsx
+2025-11-11 18:53:26,584 - utils.excel_exporter - INFO - Total de registros: 91
+2025-11-11 18:59:58,241 - WDM - INFO - ====== WebDriver manager ======
+2025-11-11 18:59:59,613 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-11 19:00:00,146 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-11 19:00:00,826 - WDM - INFO - Driver [C:\Users\migue\.wdm\drivers\chromedriver\win64\142.0.7444.162\chromedriver-win32/chromedriver.exe] found in cache
+2025-11-11 19:00:02,379 - scrapers.selenium_scraper - INFO - Coletando 500 cryptos em 5 páginas...
+2025-11-11 19:00:02,380 - scrapers.selenium_scraper - INFO - 📄 Processando página 1/5: https://coinmarketcap.com/pt-br/?lang=pt-br&page=1
+2025-11-11 19:00:08,551 - scrapers.selenium_scraper - INFO - Encontradas 100 linhas na tabela
+2025-11-11 19:00:08,563 - scrapers.selenium_scraper - INFO - Extraídas 28 criptomoedas válidas de 100 linhas
+2025-11-11 19:00:08,564 - scrapers.selenium_scraper - INFO - ✅ Página 1: 28 cryptos coletadas (Total: 28)
+2025-11-11 19:00:11,052 - scrapers.selenium_scraper - INFO - 📄 Processando página 2/5: https://coinmarketcap.com/pt-br/?lang=pt-br&page=2
+2025-11-11 19:00:17,563 - scrapers.selenium_scraper - INFO - Encontradas 100 linhas na tabela
+2025-11-11 19:00:17,572 - scrapers.selenium_scraper - INFO - Extraídas 28 criptomoedas válidas de 100 linhas
+2025-11-11 19:00:17,572 - scrapers.selenium_scraper - INFO - ✅ Página 2: 28 cryptos coletadas (Total: 56)
+2025-11-11 19:00:20,838 - scrapers.selenium_scraper - INFO - 📄 Processando página 3/5: https://coinmarketcap.com/pt-br/?lang=pt-br&page=3
+2025-11-11 19:00:25,631 - scrapers.selenium_scraper - INFO - Encontradas 100 linhas na tabela
+2025-11-11 19:00:25,637 - scrapers.selenium_scraper - INFO - Extraídas 28 criptomoedas válidas de 100 linhas
+2025-11-11 19:00:25,637 - scrapers.selenium_scraper - INFO - ✅ Página 3: 28 cryptos coletadas (Total: 84)
+2025-11-11 19:00:28,523 - scrapers.selenium_scraper - INFO - 📄 Processando página 4/5: https://coinmarketcap.com/pt-br/?lang=pt-br&page=4
+2025-11-11 19:00:34,026 - scrapers.selenium_scraper - INFO - Encontradas 100 linhas na tabela
+2025-11-11 19:00:34,034 - scrapers.selenium_scraper - INFO - Extraídas 28 criptomoedas válidas de 100 linhas
+2025-11-11 19:00:34,034 - scrapers.selenium_scraper - INFO - ✅ Página 4: 28 cryptos coletadas (Total: 112)
+2025-11-11 19:00:36,216 - scrapers.selenium_scraper - INFO - 📄 Processando página 5/5: https://coinmarketcap.com/pt-br/?lang=pt-br&page=5
+2025-11-11 19:00:40,895 - scrapers.selenium_scraper - INFO - Encontradas 100 linhas na tabela
+2025-11-11 19:00:40,902 - scrapers.selenium_scraper - INFO - Extraídas 28 criptomoedas válidas de 100 linhas
+2025-11-11 19:00:40,903 - scrapers.selenium_scraper - INFO - ✅ Página 5: 28 cryptos coletadas (Total: 140)
+2025-11-11 19:00:43,198 - scrapers.selenium_scraper - INFO - 🎯 Coleta finalizada: 140 cryptos de 5 páginas
+2025-11-11 19:00:45,440 - utils.data_validator - INFO - Validados 140 de 140 registros
+2025-11-11 19:00:45,583 - utils.excel_exporter - INFO - Formatação aplicada para 140 registros
+2025-11-11 19:00:45,797 - utils.excel_exporter - INFO - Dados exportados para: c:\Users\migue\trabalho\análise de dados\selenium\crypto\data\cryptocurrencies_20251111_190045.xlsx
+2025-11-11 19:00:45,797 - utils.excel_exporter - INFO - Total de registros: 140
+2025-11-11 19:05:08,556 - WDM - INFO - ====== WebDriver manager ======
+2025-11-11 19:05:09,924 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-11 19:05:10,751 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-11 19:05:11,520 - WDM - INFO - Driver [C:\Users\migue\.wdm\drivers\chromedriver\win64\142.0.7444.162\chromedriver-win32/chromedriver.exe] found in cache
+2025-11-11 19:05:12,754 - scrapers.selenium_scraper - INFO - Coletando 500 cryptos em 5 páginas...
+2025-11-11 19:05:12,754 - scrapers.selenium_scraper - INFO - 📄 Processando página 1/5: https://coinmarketcap.com/pt-br/?lang=pt-br&page=1
+2025-11-11 19:14:32,470 - WDM - INFO - ====== WebDriver manager ======
+2025-11-11 19:14:33,610 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-11 19:14:34,576 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-11 19:14:35,310 - WDM - INFO - Driver [C:\Users\migue\.wdm\drivers\chromedriver\win64\142.0.7444.162\chromedriver-win32/chromedriver.exe] found in cache
+2025-11-11 19:14:36,599 - scrapers.selenium_scraper - INFO - Coletando 500 cryptos em 5 páginas...
+2025-11-11 19:14:36,600 - scrapers.selenium_scraper - INFO - 📄 Processando página 1/5: https://coinmarketcap.com/pt-br/?lang=pt-br&page=1
+2025-11-11 19:14:43,526 - scrapers.selenium_scraper - ERROR - Erro no scraping multi-página: ('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))
+2025-11-11 19:15:59,532 - WDM - INFO - ====== WebDriver manager ======
+2025-11-11 19:16:01,641 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-11 19:16:47,482 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-11 19:16:58,378 - WDM - INFO - Driver [C:\Users\migue\.wdm\drivers\chromedriver\win64\142.0.7444.162\chromedriver-win32/chromedriver.exe] found in cache
+2025-11-11 19:16:59,583 - scrapers.selenium_scraper - INFO - Coletando 500 cryptos em 5 páginas...
+2025-11-11 19:16:59,584 - scrapers.selenium_scraper - INFO - 📄 Processando página 1/5: https://coinmarketcap.com/pt-br/?lang=pt-br
+2025-11-11 19:18:02,430 - scrapers.selenium_scraper - ERROR - Erro no scraping multi-página: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xe54093
+	0xe540d4
+	0xc5e71d
+	0xcaa03d
+	0xcaa41b
+	0xcf17f2
+	0xccc954
+	0xceee17
+	0xccc706
+	0xc9da30
+	0xc9ed54
+	0x10c5744
+	0x10c091a
+	0xe7c322
+	0xe6c458
+	0xe731dd
+	0xe5c408
+	0xe5c5cc
+	0xe4675a
+	0x75e35d49
+	0x7799d6db
+	0x7799d661
+
+2025-11-11 19:20:54,402 - WDM - INFO - ====== WebDriver manager ======
+2025-11-11 19:20:55,515 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-11 19:20:56,364 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-11 19:20:57,361 - WDM - INFO - Driver [C:\Users\migue\.wdm\drivers\chromedriver\win64\142.0.7444.162\chromedriver-win32/chromedriver.exe] found in cache
+2025-11-11 19:20:58,533 - scrapers.selenium_scraper - INFO - ✅ ChromeDriver configurado com sucesso
+2025-11-11 19:20:58,534 - scrapers.selenium_scraper - INFO - Coletando cryptos em 5 páginas...
+2025-11-11 19:20:58,534 - scrapers.selenium_scraper - INFO - 📄 Página 1/5: https://coinmarketcap.com/pt-br/?lang=pt-br
+2025-11-11 19:21:28,545 - scrapers.selenium_scraper - ERROR - ❌ Erro na página 1: Message: timeout: Timed out receiving message from renderer: 28.812
+  (Session info: chrome=142.0.7444.60)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xe54093
+	0xe540d4
+	0xc5e71d
+	0xc4ec5a
+	0xc4e98d
+	0xc4c7fe
+	0xc4d3c7
+	0xc5a16e
+	0xc6c095
+	0xc71be6
+	0xc4da46
+	0xc6be27
+	0xcef14f
+	0xccc706
+	0xc9da30
+	0xc9ed54
+	0x10c5744
+	0x10c091a
+	0xe7c322
+	0xe6c458
+	0xe731dd
+	0xe5c408
+	0xe5c5cc
+	0xe4675a
+	0x75e35d49
+	0x7799d6db
+	0x7799d661
+
+2025-11-11 19:21:28,545 - scrapers.selenium_scraper - INFO - 📄 Página 2/5: https://coinmarketcap.com/pt-br/?lang=pt-br&page=2
+2025-11-11 19:21:58,560 - scrapers.selenium_scraper - ERROR - ❌ Erro na página 2: Message: timeout: Timed out receiving message from renderer: 28.246
+  (Session info: chrome=142.0.7444.60)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xe54093
+	0xe540d4
+	0xc5e71d
+	0xc4ec5a
+	0xc4e98d
+	0xc4c7fe
+	0xc4d3c7
+	0xc5a16e
+	0xc6c095
+	0xc71be6
+	0xc4da46
+	0xc6be27
+	0xcef14f
+	0xccc706
+	0xc9da30
+	0xc9ed54
+	0x10c5744
+	0x10c091a
+	0xe7c322
+	0xe6c458
+	0xe731dd
+	0xe5c408
+	0xe5c5cc
+	0xe4675a
+	0x75e35d49
+	0x7799d6db
+	0x7799d661
+
+2025-11-11 19:21:58,562 - scrapers.selenium_scraper - INFO - 📄 Página 3/5: https://coinmarketcap.com/pt-br/?lang=pt-br&page=3
+2025-11-11 19:22:39,088 - scrapers.selenium_scraper - INFO - Encontradas 100 linhas na tabela
+2025-11-11 19:22:39,118 - scrapers.selenium_scraper - INFO - Extraídas 42 criptomoedas válidas de 100 linhas
+2025-11-11 19:22:39,119 - scrapers.selenium_scraper - INFO - ✅ Página 3: 42 cryptos (Total: 42)
+2025-11-11 19:22:42,120 - scrapers.selenium_scraper - INFO - 📄 Página 4/5: https://coinmarketcap.com/pt-br/?lang=pt-br&page=4
+2025-11-11 19:23:25,442 - scrapers.selenium_scraper - INFO - Encontradas 100 linhas na tabela
+2025-11-11 19:23:25,451 - scrapers.selenium_scraper - INFO - Extraídas 10 criptomoedas válidas de 100 linhas
+2025-11-11 19:23:25,455 - scrapers.selenium_scraper - INFO - ✅ Página 4: 10 cryptos (Total: 52)
+2025-11-11 19:23:28,458 - scrapers.selenium_scraper - INFO - 📄 Página 5/5: https://coinmarketcap.com/pt-br/?lang=pt-br&page=5
+2025-11-11 19:23:58,477 - scrapers.selenium_scraper - ERROR - ❌ Erro na página 5: Message: timeout: Timed out receiving message from renderer: -0.006
+  (Session info: chrome=142.0.7444.60)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xe54093
+	0xe540d4
+	0xc5e71d
+	0xc4ec5a
+	0xc4e98d
+	0xc4c7fe
+	0xc4d3c7
+	0xc5a16e
+	0xc6c095
+	0xc71be6
+	0xc4da46
+	0xc6be27
+	0xceed26
+	0xccc706
+	0xc9da30
+	0xc9ed54
+	0x10c5744
+	0x10c091a
+	0xe7c322
+	0xe6c458
+	0xe731dd
+	0xe5c408
+	0xe5c5cc
+	0xe4675a
+	0x75e35d49
+	0x7799d6db
+	0x7799d661
+
+2025-11-11 19:23:58,479 - scrapers.selenium_scraper - INFO - 🎯 Total coletado: 52 cryptos
+2025-11-11 19:24:00,845 - utils.data_validator - INFO - Validados 52 de 52 registros
+2025-11-11 19:24:00,935 - utils.excel_exporter - INFO - Formatação aplicada para 52 registros
+2025-11-11 19:24:01,079 - utils.excel_exporter - INFO - Dados exportados para: c:\Users\migue\trabalho\análise de dados\selenium\crypto\data\cryptocurrencies_20251111_192400.xlsx
+2025-11-11 19:24:01,079 - utils.excel_exporter - INFO - Total de registros: 52
+2025-11-11 19:33:59,701 - WDM - INFO - ====== WebDriver manager ======
+2025-11-11 19:34:00,919 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-11 19:34:01,521 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-11 19:34:02,071 - WDM - INFO - Driver [C:\Users\migue\.wdm\drivers\chromedriver\win64\142.0.7444.162\chromedriver-win32/chromedriver.exe] found in cache
+2025-11-11 19:34:03,226 - scrapers.selenium_scraper - INFO - ✅ ChromeDriver configurado com sucesso
+2025-11-11 19:34:03,226 - scrapers.selenium_scraper - INFO - Coletando cryptos em 5 páginas...
+2025-11-11 19:34:03,227 - scrapers.selenium_scraper - INFO - 📄 Página 1/5: https://coinmarketcap.com/pt-br/?lang=pt-br
+2025-11-11 19:34:20,968 - scrapers.selenium_scraper - INFO - Encontradas 100 linhas na tabela
+2025-11-11 19:34:20,975 - scrapers.selenium_scraper - INFO - Extraídas 40 criptomoedas válidas de 100 linhas
+2025-11-11 19:34:20,976 - scrapers.selenium_scraper - INFO - ✅ Página 1: 40 cryptos (Total: 40)
+2025-11-11 19:34:23,977 - scrapers.selenium_scraper - INFO - 📄 Página 2/5: https://coinmarketcap.com/pt-br/?lang=pt-br&page=2
+2025-11-11 19:34:43,133 - scrapers.selenium_scraper - INFO - Encontradas 100 linhas na tabela
+2025-11-11 19:34:43,139 - scrapers.selenium_scraper - INFO - Extraídas 42 criptomoedas válidas de 100 linhas
+2025-11-11 19:34:43,139 - scrapers.selenium_scraper - INFO - ✅ Página 2: 42 cryptos (Total: 82)
+2025-11-11 19:34:46,140 - scrapers.selenium_scraper - INFO - 📄 Página 3/5: https://coinmarketcap.com/pt-br/?lang=pt-br&page=3
+2025-11-11 19:35:03,206 - scrapers.selenium_scraper - INFO - Encontradas 100 linhas na tabela
+2025-11-11 19:35:03,220 - scrapers.selenium_scraper - INFO - Extraídas 42 criptomoedas válidas de 100 linhas
+2025-11-11 19:35:03,220 - scrapers.selenium_scraper - INFO - ✅ Página 3: 42 cryptos (Total: 124)
+2025-11-11 19:35:06,221 - scrapers.selenium_scraper - INFO - 📄 Página 4/5: https://coinmarketcap.com/pt-br/?lang=pt-br&page=4
+2025-11-11 19:35:22,625 - scrapers.selenium_scraper - INFO - Encontradas 100 linhas na tabela
+2025-11-11 19:35:22,631 - scrapers.selenium_scraper - INFO - Extraídas 42 criptomoedas válidas de 100 linhas
+2025-11-11 19:35:22,632 - scrapers.selenium_scraper - INFO - ✅ Página 4: 42 cryptos (Total: 166)
+2025-11-11 19:35:25,632 - scrapers.selenium_scraper - INFO - 📄 Página 5/5: https://coinmarketcap.com/pt-br/?lang=pt-br&page=5
+2025-11-11 19:35:42,001 - scrapers.selenium_scraper - INFO - Encontradas 100 linhas na tabela
+2025-11-11 19:35:42,007 - scrapers.selenium_scraper - INFO - Extraídas 41 criptomoedas válidas de 100 linhas
+2025-11-11 19:35:42,007 - scrapers.selenium_scraper - INFO - ✅ Página 5: 41 cryptos (Total: 207)
+2025-11-11 19:35:45,009 - scrapers.selenium_scraper - INFO - 🎯 Total coletado: 207 cryptos
+2025-11-11 19:35:47,307 - utils.data_validator - INFO - Validados 207 de 207 registros
+2025-11-11 19:35:47,334 - utils.excel_exporter - INFO - Formatação aplicada para 207 registros
+2025-11-11 19:35:47,485 - utils.excel_exporter - INFO - Dados exportados para: c:\Users\migue\trabalho\análise de dados\selenium\crypto\data\cryptocurrencies_20251111_193547.xlsx
+2025-11-11 19:35:47,485 - utils.excel_exporter - INFO - Total de registros: 207
+2025-11-11 19:38:03,636 - WDM - INFO - ====== WebDriver manager ======
+2025-11-11 19:38:04,968 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-11 19:38:05,568 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-11 19:38:06,057 - WDM - INFO - Driver [C:\Users\migue\.wdm\drivers\chromedriver\win64\142.0.7444.162\chromedriver-win32/chromedriver.exe] found in cache
+2025-11-11 19:38:07,449 - scrapers.selenium_scraper - INFO - ✅ ChromeDriver configurado com sucesso
+2025-11-11 19:38:07,450 - scrapers.selenium_scraper - INFO - Coletando cryptos em 5 páginas...
+2025-11-11 19:38:07,450 - scrapers.selenium_scraper - INFO - 📄 Página 1/5: https://coinmarketcap.com/pt-br/?lang=pt-br
+2025-11-11 19:38:14,786 - scrapers.selenium_scraper - INFO - 🔄 Iniciando scroll agressivo...
+2025-11-11 19:39:22,099 - scrapers.selenium_scraper - INFO - ✅ Scroll agressivo concluído
+2025-11-11 19:39:22,485 - scrapers.selenium_scraper - INFO - Encontradas 100 linhas na tabela
+2025-11-11 19:39:22,514 - scrapers.selenium_scraper - INFO - Extraídas 100 criptomoedas válidas de 100 linhas
+2025-11-11 19:39:22,515 - scrapers.selenium_scraper - INFO - ✅ Página 1: 100 cryptos (Total: 100)
+2025-11-11 19:39:25,516 - scrapers.selenium_scraper - INFO - 📄 Página 2/5: https://coinmarketcap.com/pt-br/?lang=pt-br&page=2
+2025-11-11 19:39:33,246 - scrapers.selenium_scraper - INFO - 🔄 Iniciando scroll agressivo...
+2025-11-11 19:40:40,354 - scrapers.selenium_scraper - INFO - ✅ Scroll agressivo concluído
+2025-11-11 19:40:40,646 - scrapers.selenium_scraper - INFO - Encontradas 100 linhas na tabela
+2025-11-11 19:40:40,661 - scrapers.selenium_scraper - INFO - Extraídas 100 criptomoedas válidas de 100 linhas
+2025-11-11 19:40:40,661 - scrapers.selenium_scraper - INFO - ✅ Página 2: 100 cryptos (Total: 200)
+2025-11-11 19:40:43,662 - scrapers.selenium_scraper - INFO - 📄 Página 3/5: https://coinmarketcap.com/pt-br/?lang=pt-br&page=3
+2025-11-11 19:40:51,407 - scrapers.selenium_scraper - INFO - 🔄 Iniciando scroll agressivo...
+2025-11-11 19:41:59,573 - scrapers.selenium_scraper - INFO - ✅ Scroll agressivo concluído
+2025-11-11 19:41:59,799 - scrapers.selenium_scraper - INFO - Encontradas 100 linhas na tabela
+2025-11-11 19:41:59,812 - scrapers.selenium_scraper - INFO - Extraídas 100 criptomoedas válidas de 100 linhas
+2025-11-11 19:41:59,813 - scrapers.selenium_scraper - INFO - ✅ Página 3: 100 cryptos (Total: 300)
+2025-11-11 19:42:02,814 - scrapers.selenium_scraper - INFO - 📄 Página 4/5: https://coinmarketcap.com/pt-br/?lang=pt-br&page=4
+2025-11-11 19:42:10,164 - scrapers.selenium_scraper - INFO - 🔄 Iniciando scroll agressivo...
+2025-11-11 19:43:18,036 - scrapers.selenium_scraper - INFO - ✅ Scroll agressivo concluído
+2025-11-11 19:43:18,415 - scrapers.selenium_scraper - INFO - Encontradas 100 linhas na tabela
+2025-11-11 19:43:18,429 - scrapers.selenium_scraper - INFO - Extraídas 100 criptomoedas válidas de 100 linhas
+2025-11-11 19:43:18,429 - scrapers.selenium_scraper - INFO - ✅ Página 4: 100 cryptos (Total: 400)
+2025-11-11 19:43:21,430 - scrapers.selenium_scraper - INFO - 📄 Página 5/5: https://coinmarketcap.com/pt-br/?lang=pt-br&page=5
+2025-11-11 19:43:29,194 - scrapers.selenium_scraper - INFO - 🔄 Iniciando scroll agressivo...
+2025-11-11 19:44:36,684 - scrapers.selenium_scraper - INFO - ✅ Scroll agressivo concluído
+2025-11-11 19:44:36,927 - scrapers.selenium_scraper - INFO - Encontradas 100 linhas na tabela
+2025-11-11 19:44:36,940 - scrapers.selenium_scraper - INFO - Extraídas 99 criptomoedas válidas de 100 linhas
+2025-11-11 19:44:36,940 - scrapers.selenium_scraper - INFO - ✅ Página 5: 99 cryptos (Total: 499)
+2025-11-11 19:44:39,941 - scrapers.selenium_scraper - INFO - 🎯 Total coletado: 499 cryptos
+2025-11-11 19:44:42,313 - utils.data_validator - INFO - Validados 499 de 499 registros
+2025-11-11 19:44:42,529 - utils.excel_exporter - INFO - Formatação aplicada para 499 registros
+2025-11-11 19:44:42,802 - utils.excel_exporter - INFO - Dados exportados para: c:\Users\migue\trabalho\análise de dados\selenium\crypto\data\cryptocurrencies_20251111_194442.xlsx
+2025-11-11 19:44:42,803 - utils.excel_exporter - INFO - Total de registros: 499
